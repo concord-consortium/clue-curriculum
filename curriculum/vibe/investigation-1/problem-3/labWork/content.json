@@ -9,185 +9,149 @@
           "type": "Text",
           "format": "html",
           "text": [
-            "<p>Now you&#x27;ll actually develop your program and do your experiment!</p>"
+            "<p>Now you&#x27;ll connect a servo device to make sure the program you designed works in real life!</p>"
           ]
         }
       },
       {
         "id": "SV7XbBVyIDUGiGvw",
-        "title": "Text 1",
+        "title": "Connecting the servo",
         "content": {
           "type": "Text",
           "format": "html",
           "text": [
-            "<p>The servo just moves, but what tells it how much to move? It needs a &quot;brain&quot;!</p><p>A microcontroller is like a &quot;brain&quot; for the servo. Microcontrollers are like small, very specialized computers. </p><p>Your microcontroller is called micro:bit.</p><p>The code you make in Dataflow is what goes into the microcontroller - it&#x27;s like how your computer &quot;talks&quot; to the the little brain and tells it what specialized tasks it can do.</p><p><strong>To do the experiment, you need to connect your servo to your microcontroller and connect your microcontroller to your computer. </strong></p><p><strong>Then, drag the Dataflow tile below into your workspace </strong>(or open a new Dataflow tile)<strong> and make the program you designed to do your experiment.</strong></p>"
+            "<p>The servo just moves, but what tells it how much to move? It needs a &quot;brain&quot;!</p><p>A microcontroller is like a &quot;brain&quot; for the servo. Microcontrollers are like small, very specialized computers. </p><p>Your microcontroller is called micro:bit.</p><p>The code you make in Dataflow is what goes into the microcontroller - it&#x27;s like how your computer &quot;talks&quot; to the the little brain and tells it what specialized tasks it can do.</p><p><strong>To do the experiment, you need to connect your servo to your microcontroller and connect your microcontroller to your computer. </strong></p><p><strong>Then, in your Dataflow tile, change the &quot;Demo Servo&quot; to  &quot;Live Device&quot; and see if it works!</strong></p>"
           ]
         }
       },
-      [
-        {
-          "id": "t6cc9MTJa52H4ENk",
-          "title": "Oh no! My servo isn't connecting!",
-          "content": {
-            "type": "Text",
-            "format": "html",
-            "text": [
-              "<p>Are you having trouble connecting? Try these things:</p><ul><li>Click the lightening bolt icon at the top left of your Dataflow tile (in your workspace) and click spiker:bit, like this picture →</li></ul><p>If that doesn&#x27;t work, try these options. After each option, try connecting using the lightening bolt icon again!</p><ul><li>Make sure you&#x27;re in Google chrome (not Safari or another browser).</li><li>Turn the spiker:bit off and unplug it. Then, plug it back in and turn it on again.</li><li>Close the CLUE lesson and re-open it</li></ul><p>If all else fails, ask for help! Even engineers have connection problems sometimes!</p>"
-            ]
-          }
-        },
-        {
-          "id": "gqGbTyWRT0idQ1vL",
-          "title": "Try this first!",
-          "content": {
-            "type": "Drawing",
-            "objects": [
-              {
-                "type": "image",
-                "id": "U5vdKhPcVIXxrXkT",
-                "x": 0,
-                "y": 44.4444580078125,
-                "hFlip": false,
-                "vFlip": false,
-                "rotation": 0,
-                "visible": true,
-                "width": 129,
-                "height": 259,
-                "url": "vibe/images/Connecting-spikerbit.png",
-                "filename": "Connecting-spikerbit.png"
-              },
-              {
-                "type": "vector",
-                "id": "2hDYxAIGEINLDwej",
-                "x": 169.236083984375,
-                "y": 65.06947326660156,
-                "hFlip": false,
-                "vFlip": false,
-                "rotation": 0,
-                "visible": true,
-                "stroke": "#000000",
-                "strokeDashArray": "",
-                "strokeWidth": 2,
-                "dx": -128.8887939453125,
-                "dy": 5.5555419921875,
-                "headShape": "triangle"
-              },
-              {
-                "type": "text",
-                "id": "m8FbM5ug-Ogh2OID",
-                "x": 169.2362060546875,
-                "y": 53.95835876464844,
-                "hFlip": false,
-                "vFlip": false,
-                "rotation": 0,
-                "visible": true,
-                "width": 126.666748046875,
-                "height": 54.444427490234375,
-                "stroke": "#000000",
-                "text": "Click the lightening bolt icon"
-              },
-              {
-                "type": "text",
-                "id": "Rmsr2Re4RgUnrcvh",
-                "x": 170.3472900390625,
-                "y": 136.1805877685547,
-                "hFlip": false,
-                "vFlip": false,
-                "rotation": 0,
-                "visible": true,
-                "width": 124.444580078125,
-                "height": 32.22222900390625,
-                "stroke": "#000000",
-                "text": "Choose Spiker:bit"
-              },
-              {
-                "type": "text",
-                "id": "mhT3wHyV-IqRAcxC",
-                "x": 205.9029541015625,
-                "y": 179.51390075683594,
-                "hFlip": false,
-                "vFlip": false,
-                "rotation": 0,
-                "visible": true,
-                "width": 245.5557861328125,
-                "height": 56.6666259765625,
-                "stroke": "#008a00",
-                "text": "A pop-up should open, and you should see an option that you can connect."
-              },
-              {
-                "type": "vector",
-                "id": "okUzg-qH3TqhoEhV",
-                "x": 170.3472900390625,
-                "y": 147.29168701171875,
-                "hFlip": false,
-                "vFlip": false,
-                "rotation": 0,
-                "visible": true,
-                "stroke": "#000000",
-                "strokeDashArray": "",
-                "strokeWidth": 2,
-                "dx": -93.3333740234375,
-                "dy": -8.88885498046875,
-                "headShape": "triangle"
-              },
-              {
-                "type": "text",
-                "id": "rc81X7IAZHiPPKYR",
-                "x": 208.125244140625,
-                "y": 248.40269470214844,
-                "hFlip": false,
-                "vFlip": false,
-                "rotation": 0,
-                "visible": true,
-                "width": 247.778076171875,
-                "height": 50,
-                "stroke": "#eb0000",
-                "text": "If it says \"no compatible devices found\" try the other steps!"
-              }
-            ]
-          },
-          "layout": {
-            "height": 327.9930725097656
-          }
-        }
-      ],
       {
-        "id": "36Kei1q6SXOJPxCZ",
+        "id": "t6cc9MTJa52H4ENk",
+        "title": "Oh no! My servo isn't connecting!",
         "content": {
-          "type": "Dataflow",
-          "program": {
-            "id": "dataflow@1",
-            "nodes": {
-              "SOMjhkLKKb3Qtbuh": {
-                "id": "SOMjhkLKKb3Qtbuh",
-                "name": "Live Output",
-                "x": 333.76171875,
-                "y": 88.5859375,
-                "data": {
-                  "type": "Live Output",
-                  "plot": false,
-                  "orderedDisplayName": "Live Device 1",
-                  "tickEntries": {},
-                  "liveOutputType": "Servo",
-                  "hubSelect": "Physical Servo"
-                }
-              }
+          "type": "Text",
+          "format": "html",
+          "text": [
+            "<p>Are you having trouble connecting? Try these things:</p><ul><li>Click the lightening bolt icon at the top left of your Dataflow tile (in your workspace) and click spiker:bit, like the picture below</li></ul><p>If that doesn&#x27;t work, try these options. After each option, try connecting using the lightening bolt icon again!</p><ul><li>Make sure you&#x27;re in Google chrome (not Safari or another browser).</li><li>Turn the spiker:bit off and unplug it. Then, plug it back in and turn it on again.</li><li>Close the CLUE lesson and re-open it</li></ul><p>If all else fails, ask for help! Even engineers have connection problems sometimes!</p>"
+          ]
+        }
+      },
+      {
+        "id": "gqGbTyWRT0idQ1vL",
+        "title": "Try this first!",
+        "content": {
+          "type": "Drawing",
+          "objects": [
+            {
+              "type": "image",
+              "id": "rUs9M4AFzl0P9zR6",
+              "x": 646.9999694824219,
+              "y": 114,
+              "hFlip": false,
+              "vFlip": false,
+              "rotation": 0,
+              "visible": true,
+              "width": 269,
+              "height": 174,
+              "url": "vibe/images/Connecting-spikerbit-1.png",
+              "filename": "Connecting-spikerbit-1.png"
             },
-            "connections": {},
-            "groups": {},
-            "recentTicks": []
-          },
-          "programDataRate": 500,
-          "programZoom": {
-            "dx": 0,
-            "dy": 0,
-            "scale": 1
-          }
+            {
+              "type": "image",
+              "id": "iZNlIBYkBcyezgzw",
+              "x": 310,
+              "y": 71,
+              "hFlip": false,
+              "vFlip": false,
+              "rotation": 0,
+              "visible": true,
+              "width": 316,
+              "height": 290.0000305175781,
+              "url": "vibe/images/Icon-Dataflow-Features-1.png",
+              "filename": "Icon-Dataflow-Features-1.png"
+            },
+            {
+              "type": "text",
+              "id": "m8FbM5ug-Ogh2OID",
+              "x": 114.23614501953125,
+              "y": 296.9584197998047,
+              "hFlip": false,
+              "vFlip": false,
+              "rotation": 0,
+              "visible": true,
+              "width": 126.666748046875,
+              "height": 54.444427490234375,
+              "stroke": "#000000",
+              "text": "Click the lightening bolt icon"
+            },
+            {
+              "type": "text",
+              "id": "Rmsr2Re4RgUnrcvh",
+              "x": 969.1804809570312,
+              "y": 245.01393127441406,
+              "hFlip": false,
+              "vFlip": false,
+              "rotation": 0,
+              "visible": true,
+              "width": 124.444580078125,
+              "height": 32.22222900390625,
+              "stroke": "#000000",
+              "text": "Choose Spiker:bit"
+            },
+            {
+              "type": "text",
+              "id": "rc81X7IAZHiPPKYR",
+              "x": 787.1253662109375,
+              "y": 304.4027862548828,
+              "hFlip": false,
+              "vFlip": false,
+              "rotation": 0,
+              "visible": true,
+              "width": 247.778076171875,
+              "height": 50,
+              "stroke": "#eb0000",
+              "text": "If it says \"no compatible devices found\" try the other steps!"
+            },
+            {
+              "type": "vector",
+              "id": "fUg1okrSTr2kTkgF",
+              "x": 241.5,
+              "y": 335.00006103515625,
+              "hFlip": false,
+              "vFlip": false,
+              "rotation": 0,
+              "visible": true,
+              "stroke": "#000000",
+              "strokeDashArray": "",
+              "strokeWidth": 2,
+              "dx": 68,
+              "dy": 7.99993896484375,
+              "headShape": "triangle"
+            },
+            {
+              "type": "vector",
+              "id": "_ixLzLE3crMTG5oj",
+              "x": 969.5,
+              "y": 259,
+              "hFlip": false,
+              "vFlip": false,
+              "rotation": 0,
+              "visible": true,
+              "stroke": "#000000",
+              "strokeDashArray": "",
+              "strokeWidth": 2,
+              "dx": -59,
+              "dy": 5,
+              "headShape": "triangle"
+            }
+          ]
+        },
+        "layout": {
+          "height": 412.984375
         }
       },
       {
         "id": "l6SZ-VA_fj4_N7zj",
-        "title": "With your partner",
+        "title": "In your group doc",
         "content": {
           "type": "Question",
           "version": 1,
@@ -202,7 +166,7 @@
                 "type": "Text",
                 "format": "html",
                 "text": [
-                  "<p>Drag this blue question tile over to your workspace and do your experiment!</p><p>Use the table below to track what you do, and then answer the questions.</p>"
+                  "<p>Drag this blue question tile over to your workspace and double check that everything is working like you expected.</p><p>Use the table below to track what you do, and then answer the questions.</p>"
                 ]
               }
             },
@@ -234,7 +198,7 @@
                 "type": "Text",
                 "format": "html",
                 "text": [
-                  "<p><strong>Can you make the servo move to other angles? For example, 90% rotation, or 45% rotation?</strong></p>"
+                  "<p><strong>Can you make the servo move to other percent  rotation? For example, 90% rotation, or 45% rotation?</strong></p>"
                 ]
               }
             },
@@ -246,6 +210,17 @@
                 "format": "html",
                 "text": [
                   "<p><strong>If no, why not? If yes, how? Is there an amount between 0-100% rotation that it </strong><strong><em>can&#x27;t</em></strong><strong> go to?</strong></p>"
+                ]
+              }
+            },
+            {
+              "id": "YWsVA4z1rxi8j6A5",
+              "title": "Question 4",
+              "content": {
+                "type": "Text",
+                "format": "html",
+                "text": [
+                  "<p><strong>Is this like what you expected? If not, what&#x27;s different?</strong></p>"
                 ]
               }
             }
@@ -294,57 +269,6 @@
         },
         "tiles": [
           "gSjzW0a16bl0_VhR"
-        ]
-      },
-      {
-        "sharedModel": {
-          "type": "SharedDataSet",
-          "id": "WW3lJ1OcD4O9CA8W",
-          "providerId": "36Kei1q6SXOJPxCZ",
-          "dataSet": {
-            "id": "VfSv-Zjs8cnV3GO7",
-            "name": "Program 1",
-            "attributes": [
-              {
-                "id": "ATTRyZ80knpV3J0W",
-                "clientKey": "",
-                "name": "x",
-                "hidden": false,
-                "units": "",
-                "formula": {
-                  "display": ""
-                },
-                "values": [],
-                "title": ""
-              },
-              {
-                "id": "ATTRWtf_5e0vfvZ5",
-                "clientKey": "",
-                "name": "y",
-                "hidden": false,
-                "units": "",
-                "formula": {
-                  "display": ""
-                },
-                "values": [],
-                "title": ""
-              }
-            ],
-            "cases": [],
-            "sortDirection": "NONE"
-          }
-        },
-        "tiles": [
-          "36Kei1q6SXOJPxCZ"
-        ]
-      },
-      {
-        "sharedModel": {
-          "type": "SharedProgramData",
-          "id": "6X6rJQHyiw6n1jvj"
-        },
-        "tiles": [
-          "36Kei1q6SXOJPxCZ"
         ]
       }
     ]
