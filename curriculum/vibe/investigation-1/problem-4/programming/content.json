@@ -15,7 +15,7 @@
       },
       {
         "id": "Xu6XpRHsM3ej4fhj",
-        "title": "With your partner!",
+        "title": "In your group doc",
         "content": {
           "type": "Question",
           "version": 1,
@@ -39,7 +39,33 @@
               "title": "How will you connect your prosthesis to the servo?",
               "content": {
                 "type": "Drawing",
-                "objects": []
+                "objects": [
+                  {
+                    "type": "text",
+                    "id": "W0MBTy3hpXazLjN5",
+                    "x": 134.5,
+                    "y": 44.000030517578125,
+                    "hFlip": false,
+                    "vFlip": false,
+                    "rotation": 0,
+                    "visible": true,
+                    "width": 271,
+                    "height": 75.00003051757812,
+                    "stroke": "#000000",
+                    "text": "You can draw in this tile, or you can draw on a piece of paper!"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "hETy_k5g3uuafgol",
+              "title": "Connecting with the software",
+              "content": {
+                "type": "Text",
+                "format": "html",
+                "text": [
+                  "<p>Look back at the Dataflow program you made last time. Is there anything else you need to modify about it to make it work well with your gripper?</p>"
+                ]
               }
             },
             {
@@ -85,17 +111,6 @@
                 "format": "html",
                 "text": [
                   "<p></p>"
-                ]
-              }
-            },
-            {
-              "id": "hETy_k5g3uuafgol",
-              "title": "Looking back at the hardware one more time...",
-              "content": {
-                "type": "Text",
-                "format": "html",
-                "text": [
-                  "<p>Is there anything else you need to modify about the hardware to make it work well with your Dataflow program?</p>"
                 ]
               }
             }
